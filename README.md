@@ -4,10 +4,10 @@
     <span> Gustavo Henrique Vale</span>
 </h1>
 
-Estudante de programação, buscando uma transição de carreira, trabalhando há mais de 10 anos de forma autonoma na área de vendas, no momento estou adquirindo conhecimento e me decidindo por qual linguagem começar a me especializar.
+Estudante de Analise e Desenvolvimento de Sistemas, pela faculdade Cruzeiro do Sul Virtual, estou em busca de uma transição de carreira, venho trabalhando há mais de 10 anos de forma autonoma na área de vendas e no momento estou adquirindo conhecimento e o maximo de aprendizado possivel para me tornar um profissional reconhecido na área de tecnologia.
 
 ## Objetivo
-Estudar muito hard skills, começando por front-end, tendo em vista que sempre vou estar em busca de adquirir novas habilidades.
+Estudar meu curso e buscar conteudos por fora, me tornar forte na parte de front-end primeiro e depois buscar mais conhecimento na parte do back-end, visando me tornar um desenvolvedor full-stack.
 
 ## Habilidades
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
